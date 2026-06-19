@@ -1,0 +1,6 @@
+{
+  "name": "EnterpriseFlow AI",
+  "description": "Multi-Agent AI Operating System that autonomously manages enterprise workflows, task execution, approvals, reporting, and knowledge caching using RAG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
