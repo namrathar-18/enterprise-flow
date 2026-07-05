@@ -25,7 +25,7 @@ function getGeminiClient(): GoogleGenAI | null {
         apiKey: key,
         httpOptions: {
           headers: {
-            'User-Agent': 'aistudio-build',
+            'User-Agent': 'enterpriseflow-ai',
           }
         }
       });
